@@ -17,9 +17,21 @@ return {
     },
   },
   {
+    "folke/tokyonight.nvim",
+    lazy = false,
+    priority = 1000,
+    opts = {
+      style = "moon",
+      on_colors = function(colors)
+        colors.purple = "#cba6f7"
+      end,
+    },
+  },
+  -- Configure LazyVim to load the colorscheme
+  {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "tokyonight-night",
+      colorscheme = "tokyonight",
     },
   },
 }

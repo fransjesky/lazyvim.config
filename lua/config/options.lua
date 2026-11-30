@@ -3,4 +3,4 @@
 -- Add any additional options here
 
 -- disable this row below to change the cursor to default
-vim.opt.guicursor = "n-v-c:hor20,i-ci-ve:hor20,r-cr-o:hor20"
+-- vim.opt.guicursor = "n-v-c:hor20,i-ci-ve:hor20,r-cr-o:hor20"
